@@ -1,0 +1,71 @@
+.vc-linkguard-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 4px;
+}
+
+.vc-linkguard-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    max-width: 100%;
+    padding: 2px 8px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    background: transparent;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    cursor: pointer;
+}
+
+.vc-linkguard-badge > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.vc-linkguard-badge > svg {
+    flex: none;
+}
+
+.vc-linkguard-safe {
+    color: #3ba55d;
+}
+
+.vc-linkguard-warn {
+    color: #e8912d;
+}
+
+.vc-linkguard-danger {
+    border-color: #da373c;
+    background: #da373c;
+    color: #fff;
+}
+
+.vc-linkguard-details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--text-default);
+    overflow-wrap: anywhere;
+}
+
+.vc-linkguard-details ul {
+    margin: 4px 0 0;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.vc-linkguard-action {
+    align-self: flex-start;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #e8912d;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
