@@ -14,7 +14,7 @@ Plugin [Vencord](https://github.com/Vendicated/Vencord) qui repère les liens et
 
 | Badge | Exemples |
 |---|---|
-| 🔴 Dangereux | `dlscord.gift`, `discord.com.evil.ru`, `discord.com@evil.ru`, lettres cyrilliques, texte qui affiche un site et en ouvre un autre, `facture.pdf.exe`, pièges à IP |
+| 🔴 Dangereux | `dlscord.gift` (un **L** à la place du **i** de `discord.gift`), `discord.com.evil.ru`, `discord.com@evil.ru`, lettres cyrilliques, texte qui affiche un site et en ouvre un autre, `facture.pdf.exe`, pièges à IP |
 | 🟠 À vérifier | Liens raccourcis, adresses IP, redirections, `.exe`, bots qui demandent l'accès à ton compte |
 | 🟢 Rien de suspect | Aucun signe repéré |
 
@@ -22,7 +22,13 @@ Plugin [Vencord](https://github.com/Vendicated/Vencord) qui repère les liens et
 - Clic sur un lien rouge : bloqué, avec demande de confirmation.
 - Messages transférés, embeds et boutons de bots sont aussi analysés.
 
-![Badge vert sous un vrai lien discord.gift](images/badge-vert.png)
+**Le faux**, `dlscord.gift` avec un **L** :
+
+![Badge rouge « Dangereux » sous un lien dlscord.gift](images/badge-rouge.png)
+
+**Le vrai**, `discord.gift` avec un **i** :
+
+![Badge vert « Rien de suspect » sous un lien discord.gift](images/badge-vert.png)
 
 ### Anti-fuite
 
